@@ -43,11 +43,11 @@ The first local call can take longer due to planning. The speed benefit comes fr
 
 **New Search** clears the active page, selected crop, condition and conversation. Choose a photo to start local analysis immediately. Cancelling leaves a blank workspace. **Open image** lets you preview before running Qwen.
 
-**Timing → Export PDF** saves the current draft even if no checkboxes are selected, some readings conflict or no rows could be read. Pending fields are highlighted and the whole-page and row review states are printed separately. The report excludes raw guesses, chat and photos. Editing a field resets its review status. A tick only records a comparison. The unchanged Bengali viva guide describes an earlier version. Its PDF lock and restricted Ask description no longer apply.
+**Timing → Export PDF** saves the current draft even if no checkboxes are selected, some readings conflict or no rows could be read. Pending fields are highlighted and the whole-page and row review states are printed separately. The report excludes raw guesses, chat and photos. Editing a field resets its review status. A tick only records a comparison.
 
 **History** shows the most recent 25 searches, updated results, review states and up to 12,000 recent chat characters per search. Select a record to read it or export its draft. A chat-only entry has no prescription PDF. Entries are local and cannot reconstruct past searches from V5. The history file omits original images, filenames and raw OCR, but the fields and chat can still contain sensitive information. Anyone using the same Windows login can read them.
 
-History starts enabled. Open History to pause saving, delete a record or clear all records. Re-enable before a new search. On Windows the app uses pywin32 and current-user DPAPI in **%LOCALAPPDATA%\SehatGuru\history.dat**. If protected storage is unavailable or the file cannot be read, the app keeps new records in memory only. A failed disk update may leave an earlier saved copy. Check History for storage warnings. Exported PDFs are separate, unencrypted files. Delete them separately. Use only authorized, de-identified classroom material.
+History starts enabled. Open History to pause saving, delete a record or clear all records. Re-enable before a new search. On Windows the app uses pywin32 and current-user DPAPI in **%LOCALAPPDATA%\SehatGuru\history.dat**. If protected storage is unavailable or the file cannot be read, the app keeps new records in memory only. A failed disk update may leave an earlier saved copy. Check History for storage warnings. Exported PDFs are separate, unencrypted files. Delete them separately. Use only authorized, de-identified samples.
 
 ## How Ask works
 
@@ -55,7 +55,7 @@ History starts enabled. Open History to pause saving, delete a record or clear a
 - For general health questions, type a named topic, such as “What are common symptoms of asthma?” or “আয়ুর্বেদিক পণ্যের ঝুঁকি কী?” The optional condition field accepts the wording from the clinician. The app does not derive a disease from a medicine list. You can ask a general question without loading a page.
 - Ask “What is #1 used for?” after comparing the row. Unchecked or conflicting names cannot be used as row context. For a follow-up the local model can receive the previous question, optional condition and one eligible name. It receives no image through Ask. Do not type personal identifiers.
 - The three shortcut examples use in-app reference notes. Other educational answers use local Qwen, a restricted output schema, text checks and a second model request to screen the answer. No web search, verified drug database or clinician review is performed at runtime. The model and language detection can be wrong. Some follow-ups, ambiguous questions and local brands may go unanswered.
-- This coursework demo is unsuitable for independent diagnosis, medicine selection, doses, treatment changes or emergency triage. The alert word list is incomplete. In an emergency in India call 112 directly.
+- This prototype is unsuitable for independent diagnosis, medicine selection, doses, treatment changes or emergency triage. The alert word list is incomplete. In an emergency in India call 112 directly.
 
 Sources for the example notes and alerts include [MedlinePlus fever](https://medlineplus.gov/fever.html), [MedlinePlus azithromycin](https://medlineplus.gov/druginfo/meds/a697037.html), [NCCIH on Ayurveda](https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth), [emergency signs](https://medlineplus.gov/ency/article/001927.htm) and [India ERSS](https://112.gov.in/). See also [Windows data protection](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata).
 
@@ -68,7 +68,9 @@ Sources for the example notes and alerts include [MedlinePlus fever](https://med
 5. Select the output language beside **Enhanced preview**. Review fields, checkboxes, Ask responses, Timing and PDF labels support English, Bengali, Hindi, Tamil, Telugu, Marathi, Gujarati, Urdu, Nepali and Assamese. The navigation and technical messages remain in English. Choose the printed input language independently on **OCR**. Automatic question language detection is heuristic, particularly for shared scripts. Use the manual choice for ambiguous cases.
 6. Review each field beside the original. Names, numbers, units and directions stay in their source language. Whitespace and equivalent Unicode representations are normalized. Never fill gaps just to export. The review checkboxes are available for incomplete drafts. Export is available whether or not review is complete.
 
-**For a paper.** The two views can repeat the same mistake. Image processing can also obscure faint marks, increase omissions or change line breaks. Test accuracy on separately labelled handwriting before claiming an improvement. The word-classifier benchmark below has a different scope. No Qwen retraining was performed. The original Bengali viva guide remains unchanged.
+**Limitations**
+
+The two views can repeat the same mistake. Image processing can also obscure faint marks, increase omissions or change line breaks. Test accuracy on separately labelled handwriting before claiming an improvement. The word-classifier benchmark below has a different scope. No Qwen retraining was performed.
 
 ## Handwritten word recognition · V4 ensemble retained
 
@@ -97,7 +99,7 @@ A native PyQt5 window lets a reviewer compare the source with extracted fields. 
 
 ## Experiment 1 · Train and evaluate handwritten word recognition
 
-Open **training/Train_and_Compare.ipynb** in a fresh Colab CPU runtime and run the cells in order. The notebook includes all code and downloads the public dataset into the runtime. The final cell exports metrics, the confusion matrix and NumPy model weights. Keep a copy of your own run for your viva.
+Open **training/Train_and_Compare.ipynb** in a fresh Colab CPU runtime and run the cells in order. The notebook includes all code and downloads the public dataset into the runtime. The final cell exports metrics, the confusion matrix and NumPy model weights.
 
 For local training, open PowerShell in the extracted Sehat_Guru_v8 folder after setup.
 
@@ -159,25 +161,13 @@ The evaluator scores unedited extraction. It preserves case, units and punctuati
 
 Report precision, recall, F1, number of missing fields, error examples and inference time. Keep raw and human-corrected results separate. No full-page accuracy is available until this experiment runs. Never use the word-classification accuracy for this purpose.
 
-## Demonstration and viva
-
-Start with the training results. Draw a crop and explain why the fixed classifier can suggest an incorrect name for a fictional word. Click Analyze with Qwen to run actual inference. Show the source lines and review stage. Clear one field and export a draft to demonstrate Pending. Restore only a verifiable value. Finish with the reviewed timing record. If Ollama is unavailable, explicitly label Practice as a UI walkthrough.
-
-**What did we train?** Two CNNs for the ensemble and three earlier supervised baselines on labelled word crops. Qwen is a pretrained component.
-
-**Why use a local model?** It works through the existing local Ollama installation and avoids a paid inference API. Real latency depends on the laptop.
-
-**Why do we need a reviewer?** Both transcription and extraction can introduce errors. A structured JSON response guarantees neither medical correctness nor completeness.
-
-**How can the work improve?** Evaluate writer-disjoint full pages, study unknown medicine names and compare extraction errors by handwriting quality and language.
-
 ## References and privacy
 
 - [Ollama model card](https://ollama.com/library/qwen3.5:4b), [vision inputs](https://docs.ollama.com/capabilities/vision) and [structured output](https://docs.ollama.com/capabilities/structured-outputs)
 - [Qubrid tutorial that inspired the workflow](https://www.youtube.com/watch?v=EYr0-IDm78g)
 - [WHO guidance on multimodal models in health](https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models)
 
-Only the desktop and local Ollama service handle the selected image in the live workflow. Local services, operating systems and backup tools may retain data. Use fictional examples for presentations. The app writes reports only on request. The evaluator writes numeric results and document categories. Git repositories and public submissions should exclude patient data, environment folders, exported reports and dataset caches. Check dataset and software licence terms before redistribution.
+Only the desktop and local Ollama service handle the selected image in the live workflow. Local services, operating systems and backup tools may retain data. Use fictional examples when demonstrating the app. The app writes reports only on request. The evaluator writes numeric results and document categories. Git repositories and public submissions should exclude patient data, environment folders, exported reports and dataset caches. Check dataset and software licence terms before redistribution.
 
 ## Included resources
 

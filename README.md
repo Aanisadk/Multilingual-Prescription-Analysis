@@ -70,7 +70,7 @@ In 340 paired Linux desktop tests the median time to insert local text fell from
 
 The [training notebook](training/Sehat_Guru_Training_Fixed.ipynb) covers data cleaning, training, validation, test evaluation and ONNX export. The app uses the [included ensemble](app/model/cnn/) on CPU. No training is required for the demo. The optional SVM baseline ships in two parts. The loader combines and verifies them in memory automatically.
 
-Run **Run-Tests.cmd** after setup to exercise the interface and local models with simulated Ollama responses. **03-Check-Qwen.cmd** tests a live local model on synthetic pages. See the [test notes](TEST_NOTES.txt) for the scope of each check.
+Run **Run-Tests.cmd** after setup to exercise the interface and local models with simulated Ollama responses. **03-Check-Qwen.cmd** tests a live local model on synthetic pages.
 
 </details>
 

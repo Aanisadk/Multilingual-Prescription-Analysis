@@ -28,7 +28,7 @@ This is one component of the native research app, **not full-page OCR**. It rank
 
 - Colab: Upload Prescription_Analysis_Training.ipynb. Select a GPU runtime if available, then Run all. It creates a local results archive at the end and does not need your Google Drive or Kaggle credentials.
 - Terminal: Install requirements-train.txt in a virtual environment. From this folder execute `python train.py --epochs 12 --output results`. For a smaller fixed CPU experiment pass `--architecture compact --epochs 8 --threads 2`. For a longer GPU experiment pass `--epochs 35`. A GPU is selected automatically when available. Run `python baseline.py --output results_baseline` for the optional HOG–SVM baseline.
-- Source data downloads on the first run. No clinical images, credentials, or source dataset bytes are included. Keep the notebook for coursework and research, not as a tool for medication decisions.
+- Source data downloads on the first run. No clinical images, credentials, or source dataset bytes are included. Use the notebook for research only. Do not use its output to make medication decisions.
 
 ## Read the result
 

@@ -1,6 +1,6 @@
 ﻿Sehat Guru   |   Windows quick start
 Local prescription transcription and handwritten word recognition
-Research software for a final-year AI/ML project
+Desktop research prototype for Windows
 
 VERSION 8
 Start 02-Start-Sehat-Guru.cmd in this new folder before testing.
@@ -25,7 +25,6 @@ In Ask, try the Fever, Azithromycin and Ayurveda reference buttons. Ask other
 general questions through local Qwen. Type a known condition if applicable.
 Do not use the demo to diagnose a condition or select a drug, dose or remedy.
 In an emergency in India call 112. Do not wait for this application.
-The older viva guide is unchanged. V8 supersedes its PDF and Ask instructions.
 
 Use a fresh folder. Keep your older installation separate.
 Choose your output language beside Enhanced preview. The preview is optional.
@@ -38,7 +37,7 @@ Read README.md for the V8 changes and PROJECT_GUIDE.md for the evaluation method
 The trained ensemble is included. No Colab training is needed to launch the app.
 Choose ML lab and select one word. Switch between Ensemble A+B and HOG + SVM.
 The 90.63% ensemble score counts 677 correct words among all 747 test images.
-Qwen is unchanged and runs separately. Read VIVA_BANGLA.txt before presenting.
+Qwen is unchanged and runs separately.
 
 FIRST RUN
 1. Extract the full ZIP into a writable folder. Open the folder containing 02-Start-Sehat-Guru.cmd.
@@ -54,7 +53,7 @@ FIRST RUN
    downloads the Python packages. Use this same file for later launches.
    Check-Setup.cmd is an optional deeper check after setup.
 6. To see the code in VS Code, use File > Open Folder and choose the extracted project directory.
-   Begin with app/main.py and app/engine.py. See VIVA_BANGLA.txt for help.
+   Begin with app/main.py and app/engine.py.
 
 SHOW THE PROJECT
 - Practice loads a fictional example plus PRE-FILLED answers. This demonstrates

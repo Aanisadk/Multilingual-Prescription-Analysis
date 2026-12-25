@@ -1,0 +1,5 @@
+Pillow>=11,<14
+numpy>=1.26,<3
+PyQt5==5.15.11
+onnxruntime>=1.19,<2
+pywin32>=308; sys_platform == "win32"

@@ -1,0 +1,37 @@
+{
+  "graphs": 500,
+  "unreachable": 113,
+  "per_batch": 80,
+  "algorithms": {
+    "Dijkstra": {
+      "matches": 500,
+      "n": 100,
+      "median_us": 1.922,
+      "p95_us": 2.745
+    },
+    "DAG": {
+      "matches": 500,
+      "n": 100,
+      "median_us": 3.174,
+      "p95_us": 4.709
+    },
+    "Bellman-Ford": {
+      "matches": 500,
+      "n": 100,
+      "median_us": 2.215,
+      "p95_us": 5.781
+    },
+    "Floyd-Warshall": {
+      "matches": 500,
+      "n": 100,
+      "median_us": 7.952,
+      "p95_us": 28.387
+    },
+    "Enumeration": {
+      "matches": 500,
+      "n": 100,
+      "median_us": 1.428,
+      "p95_us": 1.925
+    }
+  }
+}

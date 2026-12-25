@@ -1,0 +1,28 @@
+{
+  "status": "Measured validation trials only; holdout score pending.",
+  "model": "Multiscale HOG + RBF SVM",
+  "rows": [
+    {
+      "C": 2.0,
+      "gamma": 0.5,
+      "validation_accuracy": 0.8154050464807437,
+      "n_correct": 614,
+      "denominator": 753
+    },
+    {
+      "C": 8.0,
+      "gamma": 1.0,
+      "validation_accuracy": 0.8154050464807437,
+      "n_correct": 614,
+      "denominator": 753
+    },
+    {
+      "C": 12.0,
+      "gamma": 2.0,
+      "validation_accuracy": 0.7782204515272244,
+      "n_correct": 586,
+      "denominator": 753
+    }
+  ],
+  "scope": "Single cropped medication names; 78 known labels"
+}

@@ -1,0 +1,30 @@
+{
+  "class_count": 78,
+  "splits": {
+    "train": {
+      "source_count": 3120,
+      "retained_count": 2885,
+      "removed_count": 235,
+      "url": "https://huggingface.co/datasets/lance-format/handwriting-ocr/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+      "bytes": 13590393,
+      "sha256": "165ed8ce1ba64a586968fdf3ca9875ddbce032c3260880524726d6b30861a1d6"
+    },
+    "validation": {
+      "source_count": 780,
+      "retained_count": 753,
+      "removed_count": 27,
+      "url": "https://huggingface.co/datasets/lance-format/handwriting-ocr/resolve/refs%2Fconvert%2Fparquet/default/validation/0000.parquet",
+      "bytes": 4407172,
+      "sha256": "eaba47f35134c40ce579f076cb675393dd709c07fa572a0c1fae50f014c7fa7c"
+    },
+    "test": {
+      "source_count": 780,
+      "retained_count": 747,
+      "removed_count": 33,
+      "url": "https://huggingface.co/datasets/lance-format/handwriting-ocr/resolve/refs%2Fconvert%2Fparquet/default/test/0000.parquet",
+      "bytes": 3318722,
+      "sha256": "fcad788221c5c1cb9167e56bd4bed52856fefd463992f53e5f7a099ee3009a1a"
+    }
+  },
+  "notes": "Checked valid Parquet footer/size; retained count verified after normalization and exact dedup; not proven writer-disjoint."
+}

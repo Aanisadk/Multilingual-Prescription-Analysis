@@ -1,0 +1,48 @@
+﻿Sehat Guru 8.0 | Release checks
+
+72 automated tests passed with offscreen PyQt5 on Linux. These include
+checkbox interactions, source spelling, unsupported substitutions, ambiguous
+rows, decimal differences, one unreadable view, partial draft PDFs, language
+selection, CPU classifiers and all ten PDF languages. Ollama responses
+were simulated. No Windows or live Qwen session was available here.
+V7 covers Dijkstra paths, cache invalidation, safety routes, desktop timers,
+answer reuse after screening, 40 route labels and 500 reference graphs.
+The separate Linux timing run in training/routing used no live model.
+The measured speed of the app on Windows and real Qwen latency are unknown.
+
+V6 tests also cover History retrieval and removal, a fresh image and cancelled
+New Search, no-row PDF, partial draft labels, offline notes and response routing.
+Windows data protection was simulated using a test adapter. It has not been
+tested with a real Windows login. No clinical or language accuracy is implied.
+
+Windows check with fictional data
+1. Open Practice. Clear one dose. Export an unchecked draft in Timing.
+2. Inspect the highlighted Pending entry. Ask a question. Open History.
+3. Start New Search with app/demo/practice.png and wait for Ollama.
+4. Verify separate records, then restart and check the previous record.
+5. Check that deleting a record and exiting leaves it absent on restart.
+6. Run 03-Check-Qwen.cmd for synthetic extraction results.
+
+The V5 smoke check rendered a short printed label in each script and
+ran the installed Tesseract engine using each of the ten included packs.
+All returned text. The Assamese sample had a spelling error. Some scripts
+had differences in invisible characters. There is no language accuracy
+claim. Inspect PDF output and verify language quality with native speakers.
+For Urdu, the mixed-script display was checked visually for digit-unit order.
+
+Run 03-Check-Qwen.cmd on Windows with your model running. It tests six
+synthetic pages only. For a paper, use the evaluation instructions with
+separate annotated handwriting. The same model can repeat a mistake on
+both views. V8 has no measured full-page accuracy.
+
+Earlier V4 checks for the unchanged ML lab
+On Linux with PyQt5 5.15.11 and offscreen rendering, 30 unit and desktop tests passed.
+PyQt5 5.15.12 failed to initialize the offscreen window in this environment, so
+the launcher installs the previously tested 5.15.11 version.
+The two uploaded network state dictionaries were loaded with weights_only=True.
+Their average across three views matched the ONNX top choice on all 747 words.
+The ONNX output also matched each of the 747 uploaded prediction rows.
+CPU test 677/747. CPU validation 719/753. Threshold 0.50 kept 646 test
+predictions, with 628 correct. The remaining 101 were below threshold.
+The original weights, ONNX file and label order are unchanged.
+Both training and application preprocessing use an explicit float32 quantile.

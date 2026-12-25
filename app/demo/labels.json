@@ -1,0 +1,29 @@
+[
+  {
+    "image": "practice.png",
+    "kind": "prescription",
+    "rows": [
+      {
+        "name": "Nova-A",
+        "strength": "10 mg",
+        "dose": "1 tablet",
+        "frequency": "once daily",
+        "timing": "morning",
+        "duration": "3 days"
+      },
+      {
+        "name": "Luma-B",
+        "strength": "20 mg",
+        "dose": "1 tablet",
+        "frequency": "once daily",
+        "timing": "evening",
+        "duration": "2 days"
+      }
+    ]
+  },
+  {
+    "image": "blank.png",
+    "kind": "unreadable",
+    "rows": []
+  }
+]

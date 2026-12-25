@@ -1,0 +1,10 @@
+{
+  "page": {"kind": "prescription", "lines": [
+    "Nova-A 10 mg 1 tablet once daily morning 3 days",
+    "Luma-B 20 mg 1 tablet once daily evening 2 days"
+  ]},
+  "output": {"medicines": [
+    {"name":"Nova-A","strength":"10 mg","dose":"1 tablet","frequency":"once daily","timing":"morning","duration":"3 days","evidence":"Nova-A 10 mg 1 tablet once daily morning 3 days","unclear":false},
+    {"name":"Luma-B","strength":"20 mg","dose":"1 tablet","frequency":"once daily","timing":"evening","duration":"2 days","evidence":"Luma-B 20 mg 1 tablet once daily evening 2 days","unclear":false}
+  ]}
+}

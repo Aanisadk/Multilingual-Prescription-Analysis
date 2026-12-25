@@ -1,0 +1,7 @@
+# Benchmark provenance and limits
+
+The source is [Doctor’s Handwritten Prescription BD](https://www.kaggle.com/datasets/mamun1113/doctors-handwritten-prescription-bd-dataset). The training entry point downloads the [Lance-format Parquet mirror](https://huggingface.co/datasets/lance-format/handwriting-ocr), which states ODbL database licensing with original image copyright retained. The [authors’ Mendeley Data record](https://doi.org/10.17632/zjjtptvn6f.1) describes croppings screened to retain medicine-name words and specifies educational/research use in its description. This project does not redistribute the source images. Cite these sources and their terms.
+
+The mirror, not a resplit from Mendeley, supplies the 3,120/780/780 partitions before cleaning. A 78-way CNN operates on a **single cropped Latin-script medication-name word** from Bangladesh. Exact original bytes and normalized image duplicates are removed, prioritizing the source test split over validation, then training. Near-duplicates and same-writer handwriting can still occur. Validation selects a checkpoint; test is held out by the experiment. Explain results only as a closed-set cropped-word benchmark; the app’s language choice is not evidence of multilingual OCR. Dataset size, training counts and reported scores come from the actual run's metrics file.
+
+Research prototype only. Do not use outputs to identify a drug to take, choose or change a dose, diagnose, or make treatment decisions. Unclear text always needs verification by the prescriber or pharmacist.

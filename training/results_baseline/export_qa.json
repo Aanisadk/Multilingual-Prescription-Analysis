@@ -1,0 +1,14 @@
+{
+  "export": "data-only NumPy arrays",
+  "filename": "medname_hog_svm.npz",
+  "media_basename_only": true,
+  "dtype": "float32",
+  "bytes": 23942423,
+  "n_heldout_predictions_compared": 747,
+  "prediction_mismatch_count": 0,
+  "precision_qa": {
+    "float16": 2,
+    "float32": 0
+  },
+  "scope": "Numerical parity check against same sklearn classifier; no model tuning."
+}

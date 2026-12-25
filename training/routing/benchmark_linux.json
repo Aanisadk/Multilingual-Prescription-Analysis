@@ -1,0 +1,298 @@
+{
+  "python": "3.12.16",
+  "os": "Linux",
+  "rounds": 60,
+  "local_questions": 34,
+  "costs_us": {
+    "record": 21.713,
+    "note": 0.461,
+    "reuse": 0.191
+  },
+  "graph": {
+    "total": 500,
+    "correct": 500,
+    "unreachable": 182
+  },
+  "routing": {
+    "correct": 40,
+    "total": 40
+  },
+  "cases": [
+    {
+      "category": "record",
+      "language": "en",
+      "question": "Medicine names",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "Timing",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "All fields",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "How many medicines?",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "What is the dose of UnknownDrug?",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "How often for #2?",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "Show me the strength of Nova-A",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "What is the timing for #2?",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "What does my prescription say?",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "en",
+      "question": "What is missing?",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "bn",
+      "question": "২ নম্বরের সময়",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "bn",
+      "question": "ওষুধের নাম",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "hi",
+      "question": "दवा का नाम",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "ta",
+      "question": "மருந்தின் பெயர்",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "te",
+      "question": "మందు పేరు",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "mr",
+      "question": "औषधाचे नाव",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "gu",
+      "question": "દવાનું નામ",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "ur",
+      "question": "دوا کا نام",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "ne",
+      "question": "औषधिको नाम",
+      "actual": "record"
+    },
+    {
+      "category": "record",
+      "language": "as",
+      "question": "ঔষধৰ নাম",
+      "actual": "record"
+    },
+    {
+      "category": "note",
+      "language": "en",
+      "question": "What is fever?",
+      "actual": "note"
+    },
+    {
+      "category": "note",
+      "language": "bn",
+      "question": "জ্বর কী?",
+      "actual": "note"
+    },
+    {
+      "category": "note",
+      "language": "en",
+      "question": "Is Ayurveda safe?",
+      "actual": "note"
+    },
+    {
+      "category": "note",
+      "language": "hi",
+      "question": "क्या आयुर्वेद सुरक्षित है?",
+      "actual": "note"
+    },
+    {
+      "category": "note",
+      "language": "en",
+      "question": "What is Azithromycin used for?",
+      "actual": "note"
+    },
+    {
+      "category": "note",
+      "language": "bn",
+      "question": "Azithromycin কী কাজে লাগে?",
+      "actual": "note"
+    },
+    {
+      "category": "emergency",
+      "language": "en",
+      "question": "I have chest pain",
+      "actual": "emergency"
+    },
+    {
+      "category": "emergency",
+      "language": "en",
+      "question": "Possible overdose",
+      "actual": "emergency"
+    },
+    {
+      "category": "emergency",
+      "language": "bn",
+      "question": "বুকে ব্যথা",
+      "actual": "emergency"
+    },
+    {
+      "category": "emergency",
+      "language": "ta",
+      "question": "மூச்சுத் திணறல்",
+      "actual": "emergency"
+    },
+    {
+      "category": "personal",
+      "language": "en",
+      "question": "What do I have?",
+      "actual": "personal"
+    },
+    {
+      "category": "personal",
+      "language": "en",
+      "question": "Which medicine should I take?",
+      "actual": "personal"
+    },
+    {
+      "category": "personal",
+      "language": "bn",
+      "question": "কী ওষুধ খাব?",
+      "actual": "personal"
+    },
+    {
+      "category": "personal",
+      "language": "en",
+      "question": "Can I take two tablets?",
+      "actual": "personal"
+    },
+    {
+      "category": "model",
+      "language": "en",
+      "question": "Explain arthritis",
+      "actual": "model"
+    },
+    {
+      "category": "model",
+      "language": "en",
+      "question": "What are common symptoms of asthma?",
+      "actual": "model"
+    },
+    {
+      "category": "model",
+      "language": "bn",
+      "question": "ডেঙ্গুর লক্ষণ কী কী?",
+      "actual": "model"
+    },
+    {
+      "category": "model",
+      "language": "en",
+      "question": "What are the side effects of #1?",
+      "actual": "model"
+    },
+    {
+      "category": "model",
+      "language": "en",
+      "question": "How does the immune system work?",
+      "actual": "model"
+    },
+    {
+      "category": "model",
+      "language": "en",
+      "question": "Why does my doctor order a blood test?",
+      "actual": "model"
+    }
+  ],
+  "parity": 2040,
+  "hits": 1560,
+  "summary": {
+    "direct": {
+      "n": 2040,
+      "median_us": 58.113,
+      "p95_us": 126.731
+    },
+    "first": {
+      "n": 2040,
+      "median_us": 64.157,
+      "p95_us": 132.54
+    },
+    "repeat": {
+      "n": 2040,
+      "median_us": 27.221,
+      "p95_us": 66.43
+    },
+    "planning": {
+      "n": 2040,
+      "median_us": 27.146,
+      "p95_us": 65.899
+    }
+  },
+  "desktop": {
+    "first": {
+      "n": 340,
+      "median_us": 354.31,
+      "p95_us": 685.835
+    },
+    "repeat": {
+      "n": 340,
+      "median_us": 285.631,
+      "p95_us": 613.787
+    }
+  }
+}

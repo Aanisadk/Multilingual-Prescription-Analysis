@@ -1,0 +1,68 @@
+{
+  "model": "Multiscale HOG + RBF SVM",
+  "parameters": {
+    "C": 2,
+    "gamma": 0.5
+  },
+  "val_accuracy": 0.8154050464807437,
+  "val_correct": 614,
+  "validation_n": 753,
+  "test_accuracy": 0.7228915662650602,
+  "test_correct": 540,
+  "test_n": 747,
+  "test_macro_f1": 0.7127300701783702,
+  "test_balanced_accuracy": 0.7213217338217337,
+  "validation_search": [
+    {
+      "C": 2.0,
+      "gamma": 0.5,
+      "val_accuracy": 0.8154050464807437
+    },
+    {
+      "C": 8.0,
+      "gamma": 1.0,
+      "val_accuracy": 0.8154050464807437
+    },
+    {
+      "C": 12.0,
+      "gamma": 2.0,
+      "val_accuracy": 0.7782204515272244
+    }
+  ],
+  "split_counts": {
+    "test": {
+      "source": 780,
+      "retained": 747,
+      "removed": 33
+    },
+    "validation": {
+      "source": 780,
+      "retained": 753,
+      "removed": 27
+    },
+    "train": {
+      "source": 3120,
+      "retained": 2885,
+      "removed": 235
+    }
+  },
+  "classes": 78,
+  "target_met": false,
+  "scope": "Closed-set single Latin-script medicine-name crops only",
+  "benchmark_source_files": {
+    "train_0000.parquet": {
+      "url": "https://huggingface.co/datasets/lance-format/handwriting-ocr/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+      "sha256": "165ed8ce1ba64a586968fdf3ca9875ddbce032c3260880524726d6b30861a1d6"
+    },
+    "validation_0000.parquet": {
+      "url": "https://huggingface.co/datasets/lance-format/handwriting-ocr/resolve/refs%2Fconvert%2Fparquet/default/validation/0000.parquet",
+      "sha256": "eaba47f35134c40ce579f076cb675393dd709c07fa572a0c1fae50f014c7fa7c"
+    },
+    "test_0000.parquet": {
+      "url": "https://huggingface.co/datasets/lance-format/handwriting-ocr/resolve/refs%2Fconvert%2Fparquet/default/test/0000.parquet",
+      "sha256": "fcad788221c5c1cb9167e56bd4bed52856fefd463992f53e5f7a099ee3009a1a"
+    }
+  },
+  "fit_seconds": 54.423031632000004,
+  "limitation": "Three tried presets were logged before cloud restart; best validation tie broken by lower C and gamma. Benchmark is not established writer-disjoint; no full-page, multilingual OCR or clinical evaluation."
+}

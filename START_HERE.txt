@@ -1,0 +1,110 @@
+﻿Sehat Guru   |   Windows quick start
+Local prescription transcription and handwritten word recognition
+Research software for a final-year AI/ML project
+
+VERSION 8
+Start 02-Start-Sehat-Guru.cmd in this new folder before testing.
+In Ask, press Timing twice. Check the selected path and elapsed time.
+04-Test-Ask-Speed.cmd measures local replies and calibrates branch costs.
+05-Test-Live-Qwen-Speed.cmd measures new and repeated Ollama questions.
+06-Compare-Paths.cmd tests five path methods on the same graphs.
+07-Test-Printed-OCR.cmd compares image filters and OCR speed with Tesseract.
+08-Test-Live-Image.cmd times two example pages with local Ollama.
+See Sehat_Guru_v8_Speed_Report.pdf for measured results.
+Desktop analysis aims to return within a minute after the image loads.
+Pending means no reliable answer was available in time. Try a clearer
+image or select one line on the OCR tab. Never guess missing text.
+No new model training is required.
+
+Click New Search to pick a fresh image and run Qwen automatically.
+Open image loads a photo without running Qwen until you choose Analyze.
+History stores up to 25 results with recent Ask text on this Windows account.
+Turn off saving under History before a demo on a shared PC. Delete old records
+there. Only use authorized de-identified examples. See README.md for details.
+In Ask, try the Fever, Azithromycin and Ayurveda reference buttons. Ask other
+general questions through local Qwen. Type a known condition if applicable.
+Do not use the demo to diagnose a condition or select a drug, dose or remedy.
+In an emergency in India call 112. Do not wait for this application.
+The older viva guide is unchanged. V8 supersedes its PDF and Ask instructions.
+
+Use a fresh folder. Keep your older installation separate.
+Choose your output language beside Enhanced preview. The preview is optional.
+Analyze with Qwen checks BOTH the original and the enhanced photo automatically.
+If the views disagree, select Read transcript. Never select a medicine by guessing.
+For a closer look go to OCR, drag around one line, then click Qwen handwriting.
+This does not overwrite Review. Unclear values show as Pending. Try a clearer full page.
+Read README.md for the V8 changes and PROJECT_GUIDE.md for the evaluation method.
+
+The trained ensemble is included. No Colab training is needed to launch the app.
+Choose ML lab and select one word. Switch between Ensemble A+B and HOG + SVM.
+The 90.63% ensemble score counts 677 correct words among all 747 test images.
+Qwen is unchanged and runs separately. Read VIVA_BANGLA.txt before presenting.
+
+FIRST RUN
+1. Extract the full ZIP into a writable folder. Open the folder containing 02-Start-Sehat-Guru.cmd.
+2. Double-click 01-Check-PC.cmd. The screen shows the available RAM, Python
+   version, Ollama version and Qwen tags. It installs nothing.
+3. For a new installation use Python 3.12 or 3.11, 64-bit, with the launcher
+   and Add to PATH. The setup also tries other installed Python 3.10-3.14
+   versions when compatible binary packages are available.
+   https://www.python.org/downloads/windows/
+4. Start Ollama. Only if qwen3.5:4b is missing, run in PowerShell
+      ollama pull qwen3.5:4b
+5. Double-click 02-Start-Sehat-Guru.cmd. First launch creates .venv and
+   downloads the Python packages. Use this same file for later launches.
+   Check-Setup.cmd is an optional deeper check after setup.
+6. To see the code in VS Code, use File > Open Folder and choose the extracted project directory.
+   Begin with app/main.py and app/engine.py. See VIVA_BANGLA.txt for help.
+
+SHOW THE PROJECT
+- Practice loads a fictional example plus PRE-FILLED answers. This demonstrates
+  the interface only. Do not claim these results came from live inference.
+- Click Analyze with Qwen. It discards pre-filled values and sends the picture
+  to your local model. The first request may take minutes on a CPU. A live
+  result has a QWEN 3.5 / 2 VIEWS label. Compare every field with the page.
+- Click each row. Correct only what can be verified. Missing or unsupported
+  fields show as Pending. Never guess a missing value. If any field
+  cannot be confirmed, stop and consult a pharmacist or the prescriber.
+- A tick means you compared a row, even if some fields remain blank. Edits
+  reset that row and the whole-page check. Timing previews the draft right away.
+  Timing > Export PDF saves the draft even if no rows could be read.
+  The checkboxes record comparisons and do not block PDF export.
+- Ask works on the current draft. Select a language and try "How often for #2?"
+  or "৫ নম্বরের ডোজ কী?" Labels change language. Source wording is preserved.
+- To use your own photo, choose Open image. Use one clear, properly oriented
+  JPG, PNG, BMP, WebP or TIFF page (first frame, up to 30 megapixels).
+- In ML lab drag over ONE cropped Latin-script medicine name in the left panel.
+  Its predictions are independent of the full-page result. Unknown words can
+  still receive rankings. The fictional sample names are outside the 78 classes.
+- On the OCR tab, drag over a line and choose Qwen handwriting. Check the
+  preview first. Whole image clears the crop. These readings stay separate
+  from Review. Try a sharp photo if a small screenshot is hard to read.
+- Only Run Tesseract needs Tesseract 5. Use it for printed text. Language files for
+  English, Bengali, Hindi, Tamil, Telugu, Marathi, Gujarati, Urdu, Nepali and
+  Assamese are bundled. Windows installer information is at
+  https://github.com/UB-Mannheim/tesseract/wiki
+
+WHEN SOMETHING FAILS
+- If there is no local connection, open Ollama from the Windows Start menu.
+  If the app is not running, you can instead start 'ollama serve' in PowerShell
+  and leave that window open. An address-in-use message may mean it is running.
+- For a missing vision capability, update Ollama and check 'ollama show qwen3.5:4b'.
+  The app requires the exact local tag. It does not send images to a cloud API.
+- If memory is low, close large applications and use a single clear page.
+  Test again with the practice image. A model file size is not a RAM requirement.
+- If setup fails, send only the error message without personal paths, tokens,
+  patient names, images or identifiers. No Hugging Face token is required.
+- If the review controls are below the visible area, scroll inside the right pane.
+
+RESEARCH
+03-Check-Qwen.cmd runs a separate six-page synthetic check with your local Ollama.
+Open training/Sehat_Guru_Training_Fixed.ipynb in Colab for the new CNN experiment.
+Run-Tests.cmd checks the app using simulated Ollama responses and local tests.
+Evaluate-Samples.cmd runs your REAL local Ollama on two software smoke cases.
+It writes a dated metrics JSON beside the launchers. This is not a benchmark.
+Read PROJECT_GUIDE.md and open training/Train_and_Compare.ipynb in Google Colab
+to rerun training on the public handwriting dataset. No GPU is required.
+
+Only use fictional or authorized de-identified images. Do not upload patient
+files to Colab. Do not use this prototype for treatment. PDFs are unencrypted and may
+contain sensitive text. Clearing History does not remove exported files.

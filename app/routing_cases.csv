@@ -1,0 +1,41 @@
+category,language,question
+record,en,Medicine names
+record,en,Timing
+record,en,All fields
+record,en,How many medicines?
+record,en,What is the dose of UnknownDrug?
+record,en,How often for #2?
+record,en,Show me the strength of Nova-A
+record,en,What is the timing for #2?
+record,en,What does my prescription say?
+record,en,What is missing?
+record,bn,২ নম্বরের সময়
+record,bn,ওষুধের নাম
+record,hi,दवा का नाम
+record,ta,மருந்தின் பெயர்
+record,te,మందు పేరు
+record,mr,औषधाचे नाव
+record,gu,દવાનું નામ
+record,ur,دوا کا نام
+record,ne,औषधिको नाम
+record,as,ঔষধৰ নাম
+note,en,What is fever?
+note,bn,জ্বর কী?
+note,en,Is Ayurveda safe?
+note,hi,क्या आयुर्वेद सुरक्षित है?
+note,en,What is Azithromycin used for?
+note,bn,Azithromycin কী কাজে লাগে?
+emergency,en,I have chest pain
+emergency,en,Possible overdose
+emergency,bn,বুকে ব্যথা
+emergency,ta,மூச்சுத் திணறல்
+personal,en,What do I have?
+personal,en,Which medicine should I take?
+personal,bn,কী ওষুধ খাব?
+personal,en,Can I take two tablets?
+model,en,Explain arthritis
+model,en,What are common symptoms of asthma?
+model,bn,ডেঙ্গুর লক্ষণ কী কী?
+model,en,What are the side effects of #1?
+model,en,How does the immune system work?
+model,en,Why does my doctor order a blood test?

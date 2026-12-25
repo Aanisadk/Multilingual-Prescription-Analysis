@@ -1,0 +1,77 @@
+{
+  "scope": "One cropped Latin-script medicine name, 78 known classes. No full-page or clinical accuracy.",
+  "classes": 78,
+  "split_counts": {
+    "test": {
+      "source": 780,
+      "retained": 747,
+      "removed": 33
+    },
+    "validation": {
+      "source": 780,
+      "retained": 753,
+      "removed": 27
+    },
+    "train": {
+      "source": 3120,
+      "retained": 2885,
+      "removed": 235
+    }
+  },
+  "clean_digests": {
+    "train": "3eacd1661e130066709e6cb3403298064012d2764769bd440684053fbf5389d4",
+    "validation": "e795925daf01c4dd8402f81992a943536d4f2058ce5924e8782985735f71d8a6",
+    "test": "1fea5c5e3b1da505007582982b7133495ee3f1ea8fdbfc4c068fe83593d47b71"
+  },
+  "architecture": "A+B",
+  "views": 3,
+  "completed_epochs": {
+    "A": 23,
+    "B": 21
+  },
+  "best_epochs": {
+    "A": 23,
+    "B": 21
+  },
+  "validation": {
+    "correct": 719,
+    "total": 753,
+    "accuracy": 0.9548472775564409
+  },
+  "test": {
+    "correct": 677,
+    "total": 747,
+    "accuracy": 0.9062918340026773,
+    "macro_f1": 0.9030276651154292
+  },
+  "baseline": {
+    "correct": 540,
+    "total": 747,
+    "accuracy": 0.7228915662650602,
+    "macro_f1": 0.7127300701783702
+  },
+  "change_percentage_points": 18.340026773761707,
+  "meets_86": true,
+  "meets_90": true,
+  "validation_filter": {
+    "threshold": 0.5,
+    "retained": 707,
+    "correct": 698,
+    "coverage": 0.9389110225763613,
+    "accuracy": 0.9872701555869873
+  },
+  "filtered_test": {
+    "threshold": 0.5,
+    "retained": 646,
+    "correct": 628,
+    "coverage": 0.8647925033467202,
+    "accuracy": 0.9721362229102167
+  },
+  "torch": "2.14.1+cu130",
+  "pillow": "13.0.0",
+  "device": "cuda",
+  "notes": "The same benchmark was previously used for the SVM. Writer overlap is possible. The filter cannot detect every unknown word.",
+  "export_mismatches": 0,
+  "onnx_sha256": "69335941e78b99f47507996e310e3e5a74fcb012b515bf3524de264a066be2e4",
+  "labels_sha256": "5d9712244b525635e57498905ee4660336348c54dab65dfa6a2e6ce6144250ea"
+}

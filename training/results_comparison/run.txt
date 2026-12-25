@@ -1,0 +1,6 @@
+Verified source digests and cleaned splits. {'test': {'source': 780, 'retained': 747, 'removed': 33}, 'validation': {'source': 780, 'retained': 753, 'removed': 27}, 'train': {'source': 3120, 'retained': 2885, 'removed': 235}}
+Feature dimension: 4068
+SVM training seconds: 14.2
+validation {'Nearest centroid': {'correct': 442, 'total': 753, 'accuracy': 0.5869853917662683, 'macro_f1': 0.5762222943469513}, '1-nearest neighbor': {'correct': 586, 'total': 753, 'accuracy': 0.7782204515272244, 'macro_f1': 0.7735975034647767}, 'RBF SVM': {'correct': 614, 'total': 753, 'accuracy': 0.8154050464807437, 'macro_f1': 0.8136128408811344}}
+test {'Nearest centroid': {'correct': 362, 'total': 747, 'accuracy': 0.48460508701472554, 'macro_f1': 0.4692442684565965}, '1-nearest neighbor': {'correct': 492, 'total': 747, 'accuracy': 0.6586345381526104, 'macro_f1': 0.6449044395673144}, 'RBF SVM': {'correct': 540, 'total': 747, 'accuracy': 0.7228915662650602, 'macro_f1': 0.7127300701783702}}
+Export mismatches: 0
